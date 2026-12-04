@@ -267,18 +267,8 @@ while True:
 ```
 
 **Output**
-
 <img width="648" height="700" alt="image" src="https://github.com/user-attachments/assets/7e686e4a-8363-4b88-963f-188344397679" />
 <img width="743" height="418" alt="image" src="https://github.com/user-attachments/assets/0b8e0db5-9091-4792-a761-861f020c987c" />
-
-
-
-
-
-
-
-
-
 
 
 <h2>Result:</h2>
